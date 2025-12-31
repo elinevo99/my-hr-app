@@ -1,0 +1,7 @@
+{
+  "name": "Copy of HR Pro - מערכת ניהול משאבי אנוש",
+  "description": "מערכת מתקדמת לניהול עובדים, דיווחי היעדרות וניתוח נתונים מבוסס בינה מלאכותית.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
