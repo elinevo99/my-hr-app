@@ -33,31 +33,25 @@
         user-select: none;
         touch-action: manipulation;
       }
-      input, textarea {
-        -webkit-user-select: text;
-        user-select: text;
-      }
       .safe-top { padding-top: var(--sat); }
       .safe-bottom { padding-bottom: var(--sab); }
-      img, button { -webkit-touch-callout: none; }
     </style>
-  <script type="importmap">
+<script type="importmap">
 {
   "imports": {
-    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
-    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2",
-    "vite": "https://esm.sh/vite@^7.3.0",
+    "react": "https://esm.sh/react@^19.2.3",
     "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
     "react/": "https://esm.sh/react@^19.2.3/",
-    "react": "https://esm.sh/react@^19.2.3"
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
+    "vite": "https://esm.sh/vite@^7.3.0",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
   }
 }
 </script>
 </head>
   <body>
     <div id="root"></div>
-    <!-- שינוי קריטי: הפנייה לקובץ ה-Entry Point עבור Vite -->
     <script type="module" src="/index.tsx"></script>
   </body>
 </html>
